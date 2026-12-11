@@ -1,0 +1,16 @@
+{
+  "nextId": 1024,
+  "messages": [
+    {
+      "id": "MSG-1023",
+      "sender": "User A",
+      "receiver": "User B",
+      "message": "System handshake complete.",
+      "crc": "9B49FE29",
+      "receivedCrc": "9B49FE29",
+      "status": "VALID",
+      "retries": 0,
+      "timestamp": "2026-09-14T12:11:00.000Z"
+    }
+  ]
+}
